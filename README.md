@@ -8,12 +8,3 @@ platforms for e-commerce, SaaS, and B2B marketplace products. Passionate about A
 <a href="https://www.credly.com/badges/6398cd88-5f19-467c-8012-0d36bdf2d452">
   <img alt="AWS Certified Developer – Associate" src="./assets/aws-certified-developer-associate.png" />
 </a>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=wndisra&hide_border=true&theme=github-dark" />
-  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=wndisra&hide_border=true" />
-</picture>
-
-</div>
